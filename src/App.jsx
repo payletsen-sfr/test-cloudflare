@@ -5,7 +5,7 @@ export default function App() {
 
   return (
     <div className="flex flex-col items-center justify-center min-h-screen bg-gray-100 text-gray-900">
-      <h1 className="text-4xl font-bold mb-6">⚡ Vite + React + Tailwind</h1>
+      <h1 className="text-4xl font-bold mb-6">⚡ Vite + React + Tailwind + JS</h1>
       
       <button
         onClick={() => setCount((c) => c + 1)}
